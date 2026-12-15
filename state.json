@@ -6,14 +6,10 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 10,
+    "offer_count": 11,
     "new_available_count": 6,
-    "last_seen": "2026-12-14T06:38:53.839941+00:00",
+    "last_seen": "2026-12-15T02:44:24.990046+00:00",
     "price_history": [
-      {
-        "date": "2026-11-15",
-        "price_huf": 21990
-      },
       {
         "date": "2026-11-16",
         "price_huf": 21990
@@ -128,6 +124,10 @@
       },
       {
         "date": "2026-12-14",
+        "price_huf": 22990
+      },
+      {
+        "date": "2026-12-15",
         "price_huf": 22990
       }
     ]
@@ -283,14 +283,10 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 14,
-    "new_available_count": 7,
-    "last_seen": "2026-12-14T06:38:55.791510+00:00",
+    "offer_count": 15,
+    "new_available_count": 8,
+    "last_seen": "2026-12-15T02:44:27.243510+00:00",
     "price_history": [
-      {
-        "date": "2026-11-15",
-        "price_huf": 23490
-      },
       {
         "date": "2026-11-16",
         "price_huf": 23490
@@ -406,11 +402,15 @@
       {
         "date": "2026-12-14",
         "price_huf": 25490
+      },
+      {
+        "date": "2026-12-15",
+        "price_huf": 25490
       }
     ]
   },
   "_meta": {
-    "last_email_sent": "2026-12-09T22:21:23.363602+00:00"
+    "last_email_sent": "2026-12-15T02:44:32.955581+00:00"
   },
   "https://tarsasjatekok.com/tarsasjatek/a-tudattalan-melyen-2022": {
     "name": "Tudattalan mélyén",
@@ -421,12 +421,8 @@
     "best_status": "raktáron új",
     "offer_count": 9,
     "new_available_count": 3,
-    "last_seen": "2026-12-14T06:38:56.774416+00:00",
+    "last_seen": "2026-12-15T02:44:29.432383+00:00",
     "price_history": [
-      {
-        "date": "2026-11-15",
-        "price_huf": 25793
-      },
       {
         "date": "2026-11-16",
         "price_huf": 25793
@@ -541,6 +537,10 @@
       },
       {
         "date": "2026-12-14",
+        "price_huf": 25793
+      },
+      {
+        "date": "2026-12-15",
         "price_huf": 25793
       }
     ]
@@ -548,18 +548,14 @@
   "https://tarsasjatekok.com/tarsasjatek/homalyrev-az-oroszlanfalka-2020": {
     "name": "Homályrév",
     "page_title": "Homályrév: Az oroszlánfalka társasjáték",
-    "best_price_huf": 24990,
+    "best_price_huf": 25990,
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
     "offer_count": 13,
-    "new_available_count": 2,
-    "last_seen": "2026-12-14T06:38:57.934341+00:00",
+    "new_available_count": 1,
+    "last_seen": "2026-12-15T02:44:30.757634+00:00",
     "price_history": [
-      {
-        "date": "2026-11-15",
-        "price_huf": 23990
-      },
       {
         "date": "2026-11-16",
         "price_huf": 23990
@@ -675,6 +671,10 @@
       {
         "date": "2026-12-14",
         "price_huf": 24990
+      },
+      {
+        "date": "2026-12-15",
+        "price_huf": 25990
       }
     ]
   },
@@ -687,7 +687,7 @@
     "best_status": null,
     "offer_count": 8,
     "new_available_count": 0,
-    "last_seen": "2026-12-14T06:39:00.590184+00:00",
+    "last_seen": "2026-12-15T02:44:31.740826+00:00",
     "price_history": []
   }
 }
