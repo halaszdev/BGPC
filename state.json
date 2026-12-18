@@ -6,14 +6,10 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 10,
+    "offer_count": 9,
     "new_available_count": 6,
-    "last_seen": "2026-12-17T22:52:49.316701+00:00",
+    "last_seen": "2026-12-18T01:57:11.247017+00:00",
     "price_history": [
-      {
-        "date": "2026-11-18",
-        "price_huf": 21990
-      },
       {
         "date": "2026-11-19",
         "price_huf": 22990
@@ -128,6 +124,10 @@
       },
       {
         "date": "2026-12-17",
+        "price_huf": 22990
+      },
+      {
+        "date": "2026-12-18",
         "price_huf": 22990
       }
     ]
@@ -283,14 +283,10 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 14,
+    "offer_count": 13,
     "new_available_count": 6,
-    "last_seen": "2026-12-17T22:52:50.017516+00:00",
+    "last_seen": "2026-12-18T01:57:12.866852+00:00",
     "price_history": [
-      {
-        "date": "2026-11-18",
-        "price_huf": 23490
-      },
       {
         "date": "2026-11-19",
         "price_huf": 23490
@@ -405,6 +401,10 @@
       },
       {
         "date": "2026-12-17",
+        "price_huf": 25490
+      },
+      {
+        "date": "2026-12-18",
         "price_huf": 25490
       }
     ]
@@ -419,14 +419,10 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 10,
-    "new_available_count": 3,
-    "last_seen": "2026-12-17T22:52:50.795600+00:00",
+    "offer_count": 9,
+    "new_available_count": 2,
+    "last_seen": "2026-12-18T01:57:14.068473+00:00",
     "price_history": [
-      {
-        "date": "2026-11-18",
-        "price_huf": 25793
-      },
       {
         "date": "2026-11-19",
         "price_huf": 25793
@@ -542,6 +538,10 @@
       {
         "date": "2026-12-17",
         "price_huf": 25793
+      },
+      {
+        "date": "2026-12-18",
+        "price_huf": 25793
       }
     ]
   },
@@ -552,14 +552,10 @@
     "best_availability": null,
     "best_condition": null,
     "best_status": null,
-    "offer_count": 12,
+    "offer_count": 11,
     "new_available_count": 0,
-    "last_seen": "2026-12-17T22:52:52.855736+00:00",
+    "last_seen": "2026-12-18T01:57:15.464485+00:00",
     "price_history": [
-      {
-        "date": "2026-11-18",
-        "price_huf": 23990
-      },
       {
         "date": "2026-11-19",
         "price_huf": 23990
@@ -679,7 +675,7 @@
     "best_status": null,
     "offer_count": 8,
     "new_available_count": 0,
-    "last_seen": "2026-12-17T22:52:53.687844+00:00",
+    "last_seen": "2026-12-18T01:57:18.005681+00:00",
     "price_history": []
   }
 }
