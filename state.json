@@ -6,9 +6,9 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 8,
+    "offer_count": 9,
     "new_available_count": 5,
-    "last_seen": "2026-12-22T18:19:21.431938+00:00",
+    "last_seen": "2026-12-22T23:21:16.382348+00:00",
     "price_history": [
       {
         "date": "2026-11-23",
@@ -283,9 +283,9 @@
     "best_availability": "raktáron",
     "best_condition": "új",
     "best_status": "raktáron új",
-    "offer_count": 12,
+    "offer_count": 13,
     "new_available_count": 6,
-    "last_seen": "2026-12-22T18:19:23.405346+00:00",
+    "last_seen": "2026-12-22T23:21:18.156214+00:00",
     "price_history": [
       {
         "date": "2026-11-23",
@@ -421,7 +421,7 @@
     "best_status": "raktáron új",
     "offer_count": 8,
     "new_available_count": 2,
-    "last_seen": "2026-12-22T18:19:25.330465+00:00",
+    "last_seen": "2026-12-22T23:21:19.941146+00:00",
     "price_history": [
       {
         "date": "2026-11-23",
@@ -552,9 +552,9 @@
     "best_availability": null,
     "best_condition": null,
     "best_status": null,
-    "offer_count": 9,
+    "offer_count": 8,
     "new_available_count": 0,
-    "last_seen": "2026-12-22T18:19:27.964310+00:00",
+    "last_seen": "2026-12-22T23:21:22.480722+00:00",
     "price_history": [
       {
         "date": "2026-11-23",
@@ -659,7 +659,7 @@
     "best_status": null,
     "offer_count": 8,
     "new_available_count": 0,
-    "last_seen": "2026-12-22T18:19:30.674379+00:00",
+    "last_seen": "2026-12-22T23:21:25.263786+00:00",
     "price_history": []
   }
 }
