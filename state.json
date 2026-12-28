@@ -8,12 +8,8 @@
     "best_status": "raktáron új",
     "offer_count": 10,
     "new_available_count": 5,
-    "last_seen": "2026-12-27T23:45:18.441012+00:00",
+    "last_seen": "2026-12-28T03:25:32.918602+00:00",
     "price_history": [
-      {
-        "date": "2026-11-28",
-        "price_huf": 22990
-      },
       {
         "date": "2026-11-29",
         "price_huf": 22990
@@ -128,6 +124,10 @@
       },
       {
         "date": "2026-12-27",
+        "price_huf": 22990
+      },
+      {
+        "date": "2026-12-28",
         "price_huf": 22990
       }
     ]
@@ -285,12 +285,8 @@
     "best_status": "raktáron új",
     "offer_count": 13,
     "new_available_count": 5,
-    "last_seen": "2026-12-27T23:45:19.745984+00:00",
+    "last_seen": "2026-12-28T03:25:34.684284+00:00",
     "price_history": [
-      {
-        "date": "2026-11-28",
-        "price_huf": 25490
-      },
       {
         "date": "2026-11-29",
         "price_huf": 25490
@@ -405,6 +401,10 @@
       },
       {
         "date": "2026-12-27",
+        "price_huf": 25490
+      },
+      {
+        "date": "2026-12-28",
         "price_huf": 25490
       }
     ]
@@ -421,12 +421,8 @@
     "best_status": "raktáron új",
     "offer_count": 8,
     "new_available_count": 2,
-    "last_seen": "2026-12-27T23:45:21.210225+00:00",
+    "last_seen": "2026-12-28T03:25:36.636761+00:00",
     "price_history": [
-      {
-        "date": "2026-11-28",
-        "price_huf": 25793
-      },
       {
         "date": "2026-11-29",
         "price_huf": 25793
@@ -542,6 +538,10 @@
       {
         "date": "2026-12-27",
         "price_huf": 25793
+      },
+      {
+        "date": "2026-12-28",
+        "price_huf": 25793
       }
     ]
   },
@@ -554,12 +554,8 @@
     "best_status": null,
     "offer_count": 11,
     "new_available_count": 0,
-    "last_seen": "2026-12-27T23:45:23.789455+00:00",
+    "last_seen": "2026-12-28T03:25:39.164942+00:00",
     "price_history": [
-      {
-        "date": "2026-11-28",
-        "price_huf": 24990
-      },
       {
         "date": "2026-11-29",
         "price_huf": 24990
@@ -639,7 +635,7 @@
     "best_status": null,
     "offer_count": 8,
     "new_available_count": 0,
-    "last_seen": "2026-12-27T23:45:26.241694+00:00",
+    "last_seen": "2026-12-28T03:25:41.791976+00:00",
     "price_history": []
   }
 }
