@@ -8,7 +8,7 @@
     "best_status": "raktáron új",
     "offer_count": 10,
     "new_available_count": 5,
-    "last_seen": "2026-12-30T08:37:56.276295+00:00",
+    "last_seen": "2026-12-30T16:30:46.173251+00:00",
     "price_history": [
       {
         "date": "2026-12-01",
@@ -285,7 +285,7 @@
     "best_status": "raktáron új",
     "offer_count": 13,
     "new_available_count": 5,
-    "last_seen": "2026-12-30T08:37:58.277037+00:00",
+    "last_seen": "2026-12-30T16:30:46.914772+00:00",
     "price_history": [
       {
         "date": "2026-12-01",
@@ -410,7 +410,7 @@
     ]
   },
   "_meta": {
-    "last_email_sent": "2026-12-23T10:52:03.777515+00:00"
+    "last_email_sent": "2026-12-30T16:30:52.691731+00:00"
   },
   "https://tarsasjatekok.com/tarsasjatek/a-tudattalan-melyen-2022": {
     "name": "Tudattalan mélyén",
@@ -421,7 +421,7 @@
     "best_status": "raktáron új",
     "offer_count": 9,
     "new_available_count": 2,
-    "last_seen": "2026-12-30T08:37:59.734597+00:00",
+    "last_seen": "2026-12-30T16:30:47.708385+00:00",
     "price_history": [
       {
         "date": "2026-12-01",
@@ -554,7 +554,7 @@
     "best_status": null,
     "offer_count": 11,
     "new_available_count": 0,
-    "last_seen": "2026-12-30T08:38:00.695218+00:00",
+    "last_seen": "2026-12-30T16:30:50.383579+00:00",
     "price_history": [
       {
         "date": "2026-12-01",
@@ -627,7 +627,7 @@
     "best_status": null,
     "offer_count": 8,
     "new_available_count": 0,
-    "last_seen": "2026-12-30T08:38:03.597358+00:00",
+    "last_seen": "2026-12-30T16:30:51.203467+00:00",
     "price_history": []
   }
 }
